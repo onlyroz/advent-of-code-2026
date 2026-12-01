@@ -68,6 +68,4 @@ Adds a `--json` flag to the runner so results can be piped into other tools. Pla
 - Write plain sentences. No filler such as "This PR introduces".
 - Don't include personal inputs, session tokens, or `.env` contents.
 - Don't claim something was tested unless it was run.
-- When you create the PR yourself, end the description with this line, after a blank line. Don't add it to descriptions you write for the user to post:
-
-  🤖 Generated with [Claude Code](https://claude.com/claude-code)
+- Don't add an attribution or "Generated with" line to the end of the description.

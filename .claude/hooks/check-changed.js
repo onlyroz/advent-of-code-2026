@@ -28,7 +28,8 @@ const rel = relative(ROOT, absPath);
 if (
   rel.startsWith("..") ||
   rel.includes("node_modules") ||
-  rel.startsWith(".git")
+  rel === ".git" ||
+  rel.startsWith(".git/")
 )
   process.exit(0);
 if (!existsSync(absPath)) process.exit(0);
