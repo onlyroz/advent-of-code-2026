@@ -6,6 +6,10 @@ node_modules/
 *.swo
 *~
 
+# Python
+__pycache__/
+*.py[cod]
+
 # Advent of Code input files (personal, don't commit)
 src/days/*/input.txt
 src/days/*/test.txt
