@@ -6,7 +6,7 @@
   "main": "index.js",
   "scripts": {
     "day": "node src/runner.js",
-    "day:py": "python3 src/runner.py",
+    "day:py": ".venv/bin/python src/runner.py",
     "new": "node scripts/new-day.js",
     "test": "node --test"
   },
