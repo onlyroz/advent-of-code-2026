@@ -235,6 +235,93 @@ button:hover {
   overflow: auto;
 }
 
+.stage-split {
+  align-items: stretch;
+  gap: 1rem;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+
+.eq-panel {
+  flex: 1 1 220px;
+  min-width: 200px;
+  max-width: 320px;
+  padding: 0.85rem 1rem;
+  background: #0e120c;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  align-self: stretch;
+}
+
+.eq-panel-label {
+  margin: 0 0 0.6rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.eq-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.eq {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-start;
+  font-size: 0.78rem;
+  line-height: 1.35;
+}
+
+.eq code {
+  color: var(--ink);
+  font-size: inherit;
+  word-break: break-word;
+}
+
+.eq-mark {
+  flex: 0 0 1rem;
+  color: var(--accent-dim);
+}
+
+.eq-done .eq-mark {
+  color: var(--accent);
+}
+
+.eq-done code {
+  color: var(--accent);
+}
+
+.eq-blocked .eq-mark,
+.eq-blocked code {
+  color: #e8a0bf;
+}
+
+.eq-active .eq-mark {
+  color: #f4ffb0;
+}
+
+.eq-status {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.eq-target {
+  color: var(--accent);
+  font-weight: 600;
+}
+
 .board-canvas {
   image-rendering: pixelated;
   max-width: 100%;

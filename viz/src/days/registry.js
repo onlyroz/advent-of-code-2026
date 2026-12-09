@@ -19,6 +19,12 @@ export const DAYS = [
     load: () => import("./day06/Day06.jsx"),
   },
   {
+    id: "7",
+    label: "Day 7",
+    title: "Treasure Map",
+    load: () => import("./day07/Day07.jsx"),
+  },
+  {
     id: "9",
     label: "Day 9",
     title: "Peaceful Parlor",

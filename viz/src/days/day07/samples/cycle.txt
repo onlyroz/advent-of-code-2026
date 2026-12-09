@@ -1,0 +1,7 @@
+A is at 0,0
+B is at 30,0
+C is between A and X
+X is between C and B
+D is at 0,20
+E is +15,+0 from D
+SHOVEL is between E and B
