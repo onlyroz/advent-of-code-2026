@@ -7,18 +7,17 @@ import { lazy } from "react";
  */
 export const DAYS = [
   {
+    id: "6",
+    label: "Day 6",
+    title: "Holiday Lights",
+    load: () => import("./day06/Day06.jsx"),
+  },
+  {
     id: "9",
     label: "Day 9",
     title: "Peaceful Parlor",
     load: () => import("./day09/Day09.jsx"),
   },
-  // Example for later:
-  // {
-  //   id: "10",
-  //   label: "Day 10",
-  //   title: "…",
-  //   load: () => import("./day10/Day10.jsx"),
-  // },
 ];
 
 export const lazyDays = Object.fromEntries(
