@@ -1,0 +1,251 @@
+:root {
+  color-scheme: dark;
+  --bg: #0e120c;
+  --panel: #171d14;
+  --ink: #e8f0dc;
+  --muted: #8a9a78;
+  --accent: #c4e89a;
+  --accent-dim: #6a8f45;
+  --line: #2a3324;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  line-height: 1.45;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -10%, #1c2a14 0%, transparent 55%),
+    var(--bg);
+}
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+.shell {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.shell-brand {
+  flex: 0 1 auto;
+}
+
+.shell-sub {
+  font-family: Syne, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+  margin: 0.15rem 0 0;
+}
+
+.day-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-left: auto;
+}
+
+.day-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.1rem;
+  padding: 0.45rem 0.75rem;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  color: var(--muted);
+}
+
+.day-tab:hover {
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.day-tab-active {
+  background: var(--panel);
+  border-color: var(--line);
+  color: var(--accent);
+}
+
+.day-tab-label {
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.day-tab-title {
+  font-size: 0.72rem;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.day-tab-active .day-tab-title {
+  color: var(--accent-dim);
+}
+
+.hero {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero-text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.hero h1 {
+  font-family: Syne, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.4rem, 3vw, 2.2rem);
+  letter-spacing: -0.02em;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.72rem;
+  color: var(--accent-dim);
+  margin: 0;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  margin-left: auto;
+  gap: 0.75rem 1rem;
+  align-items: end;
+  padding: 0.65rem 0.85rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+
+@media (max-width: 720px) {
+  .hero {
+    flex-wrap: wrap;
+  }
+
+  .hero h1 {
+    white-space: normal;
+  }
+
+  .controls {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+}
+
+.controls label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.controls label.check {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.85rem;
+  color: var(--ink);
+  padding-bottom: 0.35rem;
+}
+
+select,
+button {
+  font: inherit;
+  background: var(--bg);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 0.4rem 0.65rem;
+}
+
+button {
+  cursor: pointer;
+  background: #222a1b;
+}
+
+button:hover {
+  border-color: var(--accent-dim);
+  color: var(--accent);
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+}
+
+.meta span:last-child {
+  color: var(--accent);
+}
+
+.scrub {
+  width: 100%;
+  margin-bottom: 1rem;
+  accent-color: var(--accent-dim);
+}
+
+.stage {
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  overflow: auto;
+}
+
+.board-canvas {
+  image-rendering: pixelated;
+  max-width: 100%;
+  height: auto;
+  border-radius: 2px;
+}
+
+.hint {
+  color: var(--muted);
+}
+
+code {
+  color: var(--accent);
+}

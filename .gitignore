@@ -1,4 +1,9 @@
 node_modules/
+viz/dist/
+viz/node_modules/
+viz/public/day09-input.txt
+viz/src/samples/real.txt
+viz/src/days/*/samples/real.txt
 *.log
 .DS_Store
 .env
