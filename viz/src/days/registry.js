@@ -7,6 +7,12 @@ import { lazy } from "react";
  */
 export const DAYS = [
   {
+    id: "3",
+    label: "Day 3",
+    title: "Squares in the Grove",
+    load: () => import("./day03/Day03.jsx"),
+  },
+  {
     id: "6",
     label: "Day 6",
     title: "Holiday Lights",

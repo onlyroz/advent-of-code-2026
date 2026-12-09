@@ -246,6 +246,60 @@ button:hover {
   color: var(--muted);
 }
 
+.viz-caption {
+  margin: 0.25rem 0 0.15rem;
+  font-size: 1rem;
+  color: var(--ink);
+}
+
+.viz-detail {
+  margin: 0 0 0.65rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  max-width: 40rem;
+}
+
+.viz-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0.75rem;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.viz-legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.swatch {
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 2px;
+  display: inline-block;
+}
+
+.swatch-tree {
+  background: #6a8f45;
+  border-radius: 50%;
+}
+
+.swatch-upright {
+  background: rgba(126, 200, 227, 0.7);
+}
+
+.swatch-tilted {
+  background: rgba(240, 198, 116, 0.7);
+}
+
+.swatch-probe {
+  background: #e8a0bf;
+}
+
 code {
   color: var(--accent);
 }
