@@ -25,6 +25,12 @@ export const DAYS = [
     load: () => import("./day07/Day07.jsx"),
   },
   {
+    id: "8",
+    label: "Day 8",
+    title: "Password String",
+    load: () => import("./day08/Day08.jsx"),
+  },
+  {
     id: "9",
     label: "Day 9",
     title: "Peaceful Parlor",
